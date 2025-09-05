@@ -1,0 +1,17 @@
+spring:
+  application.name:
+    learn-spring-security
+  security.user:
+    name:
+      user
+    password:
+      pass
+  datasource:
+    url:
+      jdbc:postgresql://localhost:5432/learn_spring_security_db
+    driver-class-name:
+      org.postgresql.Driver
+    username:
+      austin
+    password:
+      cookie88
